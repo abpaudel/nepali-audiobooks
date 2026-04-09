@@ -11,7 +11,7 @@ Also indexed on [Podcast Index](https://podcastindex.org/podcast/6716812).
 
 ## Available audiobooks
 As of now, most of the audiobooks are scraped from [this site](https://hamroawaz.blogspot.com/2012/04/shruti-sambeg.html).
-There are **146 audiobooks** with a total of **983 episodes**.
+There are **151 audiobooks** with a total of **1005 episodes**.
 
 <details>
 <summary>View all available audiobooks</summary>
@@ -46,6 +46,7 @@ There are **146 audiobooks** with a total of **983 episodes**.
     <li>Chita Mathi ko Bihani | Kahile Banda Nahune Dhoka | Chita Mathiko Bihani (1 episodes)</li>
     <li>Chuki | Nepali Story (1 episodes)</li>
     <li>Chuli (3 episodes)</li>
+    <li>Chyatna nasakeko chitthi (3 episodes)</li>
     <li>Cleopatra (9 episodes)</li>
     <li>Comrade Anjana and Chuki | Nepali Story (1 episodes)</li>
     <li>Comrade Anjana | Nepali Story (1 episodes)</li>
@@ -57,6 +58,7 @@ There are **146 audiobooks** with a total of **983 episodes**.
     <li>Dhamboji Chok (1 episodes)</li>
     <li>Divaswapna (4 episodes)</li>
     <li>Dristi | Nepali Story (1 episodes)</li>
+    <li>Durbhikshya (10 episodes)</li>
     <li>Dwanda Ko Abasan (4 episodes)</li>
     <li>Eleven Minutes (10 episodes)</li>
     <li>Faliyeko Saman (18 episodes)</li>
@@ -83,6 +85,7 @@ There are **146 audiobooks** with a total of **983 episodes**.
     <li>Karnali Blues (18 episodes)</li>
     <li>Karodau Kasturi (1 episodes)</li>
     <li>Kathmandu Selfie (3 episodes)</li>
+    <li>Lahure Bhaisi (1 episodes)</li>
     <li>Laila Majnu (3 episodes)</li>
     <li>Lakure Pheri Phulne Cha | Nepali Story (1 episodes)</li>
     <li>Lal Chudi | Krishna Abiral (9 episodes)</li>
@@ -97,10 +100,12 @@ There are **146 audiobooks** with a total of **983 episodes**.
     <li>Maiya (2 episodes)</li>
     <li>Mantha Darayeko Juug (13 episodes)</li>
     <li>Meera (10 episodes)</li>
+    <li>Muglaan (7 episodes)</li>
     <li>Muluk Bahira Ma (9 episodes)</li>
     <li>Naagpash (1 episodes)</li>
     <li>Nasho (1 episodes)</li>
     <li>Naughreko June (5 episodes)</li>
+    <li>Nepali Story | Laghu Katha | Short Story (1 episodes)</li>
     <li>Nihau Namaste (4 episodes)</li>
     <li>Nilo Trishna | Nepali Story (1 episodes)</li>
     <li>Nilo Trishna, Niskarsha (1 episodes)</li>
