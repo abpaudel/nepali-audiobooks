@@ -137,7 +137,7 @@ def verify_link(link, title):
     if not link.startswith('http'):
         return False
     response = requests.get(link)
-    soup = BeautifulSoup(response.text, 'html.parser').find('post-title')
+    soup = BeautifulSoup(response.text, 'html.parser').find(class_='post-title')
     if soup is None:
         return False
     post_title = soup.text
