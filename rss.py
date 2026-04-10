@@ -64,7 +64,6 @@ def save_rss_feed(audiobooks, save_path):
 
     for audiobook in audiobooks:
         print(f"\t{audiobook['title']} ({len(audiobook['episodes'])} episodes)")
-        base_dt = datetime.strptime(audiobook['timestamp'], '%a, %d %b %Y %H:%M:%S %z')
         for episode in audiobook['episodes']:
             ep_num = episode['episode_number']
             title = f"{audiobook['title']} - Episode {ep_num}"
@@ -73,7 +72,6 @@ def save_rss_feed(audiobooks, save_path):
             description += f'Report issues with episodes at <a href="{github_url}/issues">{github_url}/issues</a>.\n\n'
             description += audiobook['description']
             description += '\nEpisode description/links courtesy of https://hamroawaz.blogspot.com.'
-            pubdate = (base_dt + timedelta(hours=ep_num)).strftime('%a, %d %b %Y %H:%M:%S %z')
             image = audiobook['cover_image_link'] or cover_image
             md5_digest = hashlib.md5(audiobook['title'].encode('utf-8')).hexdigest()
             guid = f'{md5_digest}{ep_num:03d}'
@@ -82,7 +80,7 @@ def save_rss_feed(audiobooks, save_path):
             ET.SubElement(item, 'title').text = title
             ET.SubElement(item, itunes('subtitle')).text = subtitle
             _cdata_sub(item, 'description', description, cdata_map)
-            ET.SubElement(item, 'pubDate').text = pubdate
+            ET.SubElement(item, 'pubDate').text = audiobook['timestamp']
             ET.SubElement(item, 'link').text = audiobook['link']
             ET.SubElement(item, 'guid', isPermaLink='false').text = guid
             ET.SubElement(item, 'enclosure', url=episode['link'], type='audio/mpeg')
