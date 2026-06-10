@@ -2,7 +2,7 @@
 <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
     <channel>
         <title>Nepali Audiobooks</title>
-        <lastBuildDate>Fri, 10 Apr 2026 17:07:28 </lastBuildDate>
+        <lastBuildDate>Wed, 10 Jun 2026 00:28:43 </lastBuildDate>
         <link>https://abpaudel.com/nepali-audiobooks/</link>
         <language>en-us</language>
         <itunes:author>github.com/abpaudel</itunes:author>
@@ -4250,6 +4250,366 @@ Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></descri
             <guid isPermaLink="false">2136d5cd14163cdcbfc3f297000b7c16004</guid>
             <enclosure url="https://ia800305.us.archive.org/11/items/Episode4-DwandwakoAbasan-shrutisambeg-2012-05-04/Episode4-DwandwakoAbasan-shrutisambeg-2012-05-04-www.chisapaninepal.blogspot.com.mp3" type="audio/mpeg" />
             <itunes:image href="https://abpaudel.com/nepali-audiobooks/nepali-audiobooks.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 1</title>
+            <itunes:subtitle>Episode01 Ek Sarko Maya JS Poudel Nischal Prem</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 1
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00001</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Episode01-Ek-Sarko-Maya-JS-Poudel-Nischal-Prem%28www.nischalprem.com%29.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 2</title>
+            <itunes:subtitle>Episode02 Ek Sarko Maya JS Poudel Nischal Prem</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 2
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00002</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Episode02-Ek-Sarko-Maya-JS-Poudel-Nischal-Prem%28www.nischalprem.com%29.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 3</title>
+            <itunes:subtitle>Episode03 Ek Sarko Maya JS Poudel Nischal Prem</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 3
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00003</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Episode03-Ek-Sarko-Maya-JS-Poudel-Nischal-Prem%28www.nischalprem.com%29.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 4</title>
+            <itunes:subtitle>Episode04 Ek Sarko Maya JS Poudel Nischal Prem</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 4
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00004</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Episode04-Ek-Sarko-Maya-JS-Poudel-Nischal-Prem%28www.nischalprem.com%29.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 5</title>
+            <itunes:subtitle>Episode05 Ek Sarko Maya JS Poudel Nischal Prem</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 5
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00005</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Episode05-Ek-Sarko-Maya-JS-Poudel-Nischal-Prem%28www.nischalprem.com%29.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 6</title>
+            <itunes:subtitle>Episode06 Ek Sarko Maya JS Poudel Nischal Prem</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 6
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00006</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Episode06-Ek-Sarko-Maya-JS-Poudel-Nischal-Prem%28www.nischalprem.com%29.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 7</title>
+            <itunes:subtitle>Episode07 Ek Sarko Maya JS Poudel Nischal Prem</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 7
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00007</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Episode07-Ek-Sarko-Maya-JS-Poudel-Nischal-Prem%28www.nischalprem.com%29.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 8</title>
+            <itunes:subtitle>Episode08 Ek Sarko Maya JS Poudel Nischal Prem</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 8
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00008</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Episode08-Ek-Sarko-Maya-JS-Poudel-Nischal-Prem%28www.nischalprem.com%29.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 9</title>
+            <itunes:subtitle>Episode09 Ek Sarko Maya JS Poudel Nischal Prem</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 9
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00009</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Episode09-Ek-Sarko-Maya-JS-Poudel-Nischal-Prem%28www.nischalprem.com%29.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 10</title>
+            <itunes:subtitle>Episode10 Ek Sarko Maya JS Poudel Nischal Prem</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 10
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00010</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Episode10-Ek-Sarko-Maya-JS-Poudel-Nischal-Prem%28www.nischalprem.com%29.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 11</title>
+            <itunes:subtitle>Episode11 Ek Sarko Maya JS Poudel Nischal Prem</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 11
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00011</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Episode11-Ek-Sarko-Maya-JS-Poudel-Nischal-Prem%28www.nischalprem.com%29.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 12</title>
+            <itunes:subtitle>Episode12 Ek Sarko Maya JS Poudel Nischal Prem</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 12
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00012</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Episode12-Ek-Sarko-Maya-JS-Poudel-Nischal-Prem%28www.nischalprem.com%29.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 13</title>
+            <itunes:subtitle>Episode13 Ek Sarko Maya JS Poudel Nischal Prem</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 13
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00013</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Episode13-Ek-Sarko-Maya-JS-Poudel-Nischal-Prem%28www.nischalprem.com%29.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 14</title>
+            <itunes:subtitle>Episode14 Ek Sarko Maya JS Poudel Nischal Prem</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 14
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00014</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Episode14-Ek-Sarko-Maya-JS-Poudel-Nischal-Prem%28www.nischalprem.com%29.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 15</title>
+            <itunes:subtitle>Episode15 Ek Sarko Maya JS Poudel Nischal Prem</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 15
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00015</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Episode15-Ek-Sarko-Maya-JS-Poudel-Nischal-Prem%28www.nischalprem.com%29.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 16</title>
+            <itunes:subtitle>Episode16 Ek Sarko Maya JS Poudel Nischal Prem</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 16
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00016</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Episode16-Ek-Sarko-Maya-JS-Poudel-Nischal-Prem%28www.nischalprem.com%29.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 17</title>
+            <itunes:subtitle>Episode17 Ek Sarko Maya JS Poudel Nischal Prem</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 17
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00017</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Episode17-Ek-Sarko-Maya-JS-Poudel-Nischal-Prem%28www.nischalprem.com%29.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 18</title>
+            <itunes:subtitle>Episode18 Ek Sarko Maya JS Poudel Nischal Prem</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 18
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00018</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Episode18-Ek-Sarko-Maya-JS-Poudel-Nischal-Prem%28www.nischalprem.com%29.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 19</title>
+            <itunes:subtitle>Shruti Sambeg Ek sarko Maya 19 2019 06 25</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 19
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00019</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Shruti_Sambeg_Ek%20sarko%20Maya%2019_2019-06-25.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 20</title>
+            <itunes:subtitle>Shruti Sambeg Ek sarko Maya 20 2019 07 02</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 20
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00020</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Shruti_Sambeg_Ek%20sarko%20Maya%2020_2019-07-02.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 21</title>
+            <itunes:subtitle>Shruti Sambeg Ek sarko Maya 21 2019 07 09</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 21
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00021</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Shruti_Sambeg_Ek%20sarko%20Maya%2021_2019-07-09.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 22</title>
+            <itunes:subtitle>Shruti Sambeg Ek sarko Maya 22 2019 07 16</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 22
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00022</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Shruti_Sambeg_Ek%20sarko%20Maya%2022_2019-07-16.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 23</title>
+            <itunes:subtitle>Shruti Sambeg Ek sarko Maya 23 2019 07 23</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 23
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00023</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Shruti_Sambeg_Ek%20sarko%20Maya%2023_2019-07-23.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
+            <itunes:explicit>no</itunes:explicit>
+        </item>
+        <item>
+            <title>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 24</title>
+            <itunes:subtitle>Shruti Sambeg ek sarko maya 24 2019 07 30</itunes:subtitle>
+            <description><![CDATA[Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] - Episode 24
+Report issues with episodes at <a href="https://github.com/abpaudel/nepali-audiobooks/issues">https://github.com/abpaudel/nepali-audiobooks/issues</a>.
+
+एक सर्को माया [Ek Sarko Maya] by G.S. Poudel, जि.एस. पौडेल Ek Sarko Maya JS Poudel Nischal Prem
+Episode description/links courtesy of https://hamroawaz.blogspot.com.]]></description>
+            <pubDate>Fri, 22 May 2020 18:55:33 +0000</pubDate>
+            <link>https://archive.org/details/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com</link>
+            <guid isPermaLink="false">1fe732aa95c49869d3b874150c4b0d00024</guid>
+            <enclosure url="https://archive.org/download/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/Shruti_Sambeg_ek%20sarko%20maya_24_2019_07_30.mp3" type="audio/mpeg" />
+            <itunes:image href="https://archive.org/services/img/episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com/full/pct:500/0/default.jpg" />
             <itunes:explicit>no</itunes:explicit>
         </item>
         <item>
