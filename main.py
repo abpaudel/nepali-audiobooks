@@ -54,9 +54,8 @@ def get_all_audiobooks(main_page_url, post_class='post hentry', content_class='p
             continue
         audiobooks_.append(audiobook)
         added_titles.append(title)
-    # Sort audiobooks by title
-    audiobooks = sorted(audiobooks_, key=lambda x: x['title'])
-    return audiobooks
+
+    return audiobooks_
 
 
 def scrape_audiobook_episodes(link, post_class, content_class, is_retry=False):
@@ -189,4 +188,13 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
     audiobooks = get_all_audiobooks(args.main_page_url)
+
+    # Fetch additional audiobooks from archive.org
+    from archive_org_utils import get_audiobooks_from_archive_org
+    audiobooks += get_audiobooks_from_archive_org('episode-03-ek-sarko-maya-js-poudel-nischal-premwww.nischalprem.com')
+
+    # Sort audiobooks by title
+    audiobooks = sorted(audiobooks, key=lambda x: x['title'])
+
+    # Save RSS feed
     save_rss_feed(audiobooks, save_path=args.rss_path)
