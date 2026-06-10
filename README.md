@@ -11,7 +11,7 @@ Also indexed on [Podcast Index](https://podcastindex.org/podcast/6716812).
 
 ## Available audiobooks
 As of now, most of the audiobooks are scraped from [this site](https://hamroawaz.blogspot.com/2012/04/shruti-sambeg.html).
-There are **151 audiobooks** with a total of **1005 episodes**.
+There are **152 audiobooks** with a total of **1029 episodes**.
 
 <details>
 <summary>View all available audiobooks</summary>
@@ -60,6 +60,7 @@ There are **151 audiobooks** with a total of **1005 episodes**.
     <li>Dristi | Nepali Story (1 episodes)</li>
     <li>Durbhikshya (10 episodes)</li>
     <li>Dwanda Ko Abasan (4 episodes)</li>
+    <li>Ek Sarko Maya एक सर्को माया [Ek Sarko Maya] (24 episodes)</li>
     <li>Eleven Minutes (10 episodes)</li>
     <li>Faliyeko Saman (18 episodes)</li>
     <li>Fatemako Anido Raat | Christina at the Rate | Mrityu Mela | Raju Babu Shrestha (1 episodes)</li>
